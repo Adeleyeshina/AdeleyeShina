@@ -13,6 +13,7 @@
 <!-- Quick Action Badges -->
 [![Portfolio](https://img.shields.io/badge/Portfolio-shinaadeleye.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://shinaadeleye.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-adeleyeshina4%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adeleyeshina4@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B234%20905%20615%209803-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/2349056159803)
 [![GitHub](https://img.shields.io/badge/GitHub-Adeleyeshina-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Adeleyeshina)
 
 </div>
@@ -127,6 +128,6 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 
 Open to **Fullstack (TypeScript / React / Next.js)**, **Backend (Go / Node.js)**, **Fintech / PropTech**, and **Custom WordPress Plugin & Web** opportunities.
 
-📬 **[adeleyeshina4@gmail.com](mailto:adeleyeshina4@gmail.com)** · 🌐 **[shinaadeleye.vercel.app](https://shinaadeleye.vercel.app/)**
+📬 **[adeleyeshina4@gmail.com](mailto:adeleyeshina4@gmail.com)** · 💬 **[WhatsApp](https://wa.me/2349056159803)** · 📞 **[+234 905 615 9803](tel:+2349056159803)** · 🌐 **[shinaadeleye.vercel.app](https://shinaadeleye.vercel.app/)**
 
 </div>
