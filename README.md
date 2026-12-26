@@ -28,7 +28,7 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 - 🏢 **PropTech SaaS (`OurProperty.ng`):** Building and maintaining a multi-role real estate SaaS ecosystem (web app, admin portal, and public marketing site) in **Next.js, TypeScript, TanStack Query & Zustand** — covering property management, accounting, HRM, referrals, wallets, and guarantor approvals.
 - 🏦 **Fintech & Core Banking (`N.E.A.T` & `MicroPay Corporate`):** Engineered production **Go** microservices, **Wema ALAT** wallet & facial biometric integrations, **BVN/NIN** verification, loan/approval workflows, audit trails, and **React/Mantine** operations dashboards.
 - 🛒 **POS, E-Commerce & SaaS Platforms:** Built modular Point-of-Sale software (**MD Genuine POS**), **Salesplat** multi-pillar web app, **Mico Supply**, **NadiiTech Engineering**, **Iali**, and **Tbanj Apartments** with **Paystack/Stripe** payments, **Redis** caching, and bulk CSV/Excel pipelines.
-- 🔌 **WordPress & Custom Plugin Engineering:** Specialist in building production WordPress websites with **Elementor & page builders** (`EarnBnB`, `CastleLuxury Shortlet`, `TrueHealthPro`, `Health Nest`) **and** engineering custom **PHP plugins & features from scratch** — including **Tutor LMS** portals, tranche installment payments, and **WooCommerce QR-code** event ticketing & check-in systems.
+- 🔌 **WordPress & Custom Plugin Engineering:** Specialist in building production WordPress websites with **Elementor, TagDiv Composer & page builders** (`CentralPulse News`, `EarnBnB`, `CastleLuxury Shortlet`, `TrueHealthPro`, `Health Nest`) **and** engineering custom **PHP plugins & features from scratch** — including **Tutor LMS** portals, tranche installment payments, and **WooCommerce QR-code** event ticketing & check-in systems.
 
 ---
 
@@ -64,7 +64,7 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 <summary><b>🔌 WordPress Architecture, Elementor Builds & Custom Plugin Development</b></summary>
 
 - **Custom Plugin & Feature Engineering (PHP / WordPress Hooks / WooCommerce):** Build bespoke WordPress functionality from scratch — including the **Growth Hub Portal** LMS dashboard, a **Tranche Installment Payment** plugin for **Tutor LMS**, and an **Event Management & QR-Code Door Check-In** plugin for **WooCommerce**.
-- **Page Builder & High-Converting Business Sites:** Deliver responsive, SEO-optimized websites with **Elementor** and custom themes/templates across real estate/shortlets (**EarnBnB**, **CastleLuxury Shortlet**) and healthcare/telemedicine (**TrueHealthPro**, **Health Nest**).
+- **Page Builder & High-Converting Business Sites:** Deliver responsive, SEO-optimized websites with **Elementor** and **TagDiv Composer** across media/news (**CentralPulse News**), real estate/shortlets (**EarnBnB**, **CastleLuxury Shortlet**), and healthcare/telemedicine (**TrueHealthPro**, **Health Nest**).
 
 </details>
 
@@ -80,11 +80,12 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 | **Salesplat** | B2B Growth OS | Sales & growth operating system for African businesses — training, advisory, analytics, talent & tech ecosystem + CMS/admin panel. | `React 19` `TypeScript` `TanStack Router` `TanStack Query` `Tailwind v4` | *Client / Private* |
 | **Mico Supply** | E-Commerce | Construction materials storefront, contractor delivery support & admin inventory/order dashboard. | `Next.js` `TypeScript` `MongoDB` `Paystack` `Zustand` | [Live Site](https://micosupply.com/) |
 | **NadiiTech Engineering** | E-Commerce | Engineering services booking & e-commerce platform with cart, checkout & `Redis` caching. | `React` `Node.js` `Express` `MongoDB` `Redis` `Paystack` | [Live Site](https://nadiitechengineering.com/) |
+| **Aktiiv Mind Fashion** | E-Commerce | Full-stack fashion e-commerce store with cart, checkout, `Cloudinary` media & `Paystack` payments. | `React` `Node.js` `Express` `MongoDB` `Paystack` `Zustand` | [Live Site](https://amfh.shop/) |
 | **Iali** | HR Tech | Two-way hiring platform for Nigeria with JWT auth, role flows & automated PDF CV parsing. | `React` `Express` `Prisma` `JWT` `Zod` `Multer` | [Repo](https://github.com/Adeleyeshina/iali) |
-| **Tbanj Apartments** | Real Estate | Shortlet & property listing platform with `Leaflet` maps, `Cloudinary` media & admin CMS. | `Next.js` `TypeScript` `MongoDB` `Mongoose` `Leaflet` | [Repo](https://github.com/Adeleyeshina/tbanj) |
+| **Tbanj MarketPlace & Apartments** | Real Estate | Property marketplace & shortlet platform with `Leaflet` maps, `Paystack`, `Cloudinary` & admin CMS. | `Next.js` `React` `TypeScript` `MongoDB` `Paystack` | [Market](https://tbanj-ap.vercel.app/) · [Shortlet](https://tbanjapartment.com/) · [Repo](https://github.com/Adeleyeshina/tbanj) |
 | **Growth Hub WP Plugin Suite** | WordPress Plugins | Custom PHP plugins: LMS portal, Tutor LMS tranche installment payments & WooCommerce QR-code event ticketing. | `PHP` `WordPress` `WooCommerce` `Elementor` | [Events](https://github.com/Adeleyeshina/event-listing-plugin) · [Tranche](https://github.com/Adeleyeshina/tranche-payment-wordpress-plugin-for-tutor-lms) · [LMS](https://github.com/Adeleyeshina/growth-hub-portal-lms-dashboard) |
-| **EarnBnB / CastleLuxury / TrueHealthPro** | WordPress Builds | Responsive Elementor & SEO-optimized platforms for shortlet marketplaces, bookings & telemedicine brands. | `WordPress` `Elementor` `PHP` `SEO` | [EarnBnB](https://earnbnb.ng/) · [Castle](https://castleluxuryshortlet.ng/) · [TrueHealth](https://truehealthpro.wasmer.app/) |
-| **SHILTECH & Lightwaves** | Industrial / Web | Responsive engineering & construction service websites with quote/contact mail pipelines. | `HTML5` `CSS3` `JavaScript` `Node.js` `Nodemailer` | [Shiltech](https://github.com/Adeleyeshina/shiltech) · [Lightwaves](https://github.com/Adeleyeshina/lightwaves) |
+| **CentralPulse / EarnBnB / CastleLuxury / TrueHealthPro** | WordPress Builds | Responsive **Elementor** & **TagDiv Composer** sites for news media, shortlet marketplaces & telemedicine. | `WordPress` `PHP` `Elementor` `TagDiv` `SEO` | [CentralPulse](https://centralpulse.ng/) · [EarnBnB](https://earnbnb.ng/) · [Castle](https://castleluxuryshortlet.ng/) · [TrueHealth](https://truehealthpro.wasmer.app/) |
+| **SHILTECH & Lightwaves** | Industrial / Web | Responsive engineering & construction service websites with quote/contact mail pipelines. | `HTML5` `CSS3` `JavaScript` `Node.js` `Nodemailer` | [Shiltech](https://www.shiltech.org/) · [Lightwaves](https://lightwavesconstruction.netlify.app/) |
 
 ---
 
