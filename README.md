@@ -115,8 +115,12 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Adeleyeshina&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Shina Adeleye GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adeleyeshina&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img height="170em" src="https://github-readme-stats-fast.vercel.app/api?username=Adeleyeshina&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Shina Adeleye GitHub Stats" />
+<img height="170em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Adeleyeshina&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Adeleyeshina&theme=tokyonight&hide_border=true" alt="Shina Adeleye GitHub Streak" />
 
 </div>
 
