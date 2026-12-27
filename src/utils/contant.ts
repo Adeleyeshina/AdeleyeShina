@@ -217,8 +217,8 @@ export const experiences = [
     desc: "Engineered Go core banking & mobile wallet backends (Gin, Buffalo, PostgreSQL, Chart of Accounts, Wema ALAT biometric wallets, BVN/NIN facial verification, cashback, loan closure/NPL setup, audit trails, Excel/PDF exports), unit & HTTP integration tests (Go testing, httptest, Testify, go-sqlmock), and React/Mantine operations UIs.",
   },
   {
-    title: "Frontend & WordPress Developer (Contract) - Salesplat / The Growth Hub",
-    desc: "Built core multi-pillar web pages for Salesplat (React 19, TanStack Router, Tailwind v4) and engineered custom WordPress/PHP plugins for The Growth Hub — including a unified Tutor LMS student/mentor portal, flexible multi-tranche payment unlocking, and WooCommerce QR-code event ticketing.",
+    title: "Frontend & WordPress Developer (Contract) - MySalesplat / The Growth Hub",
+    desc: "Built core multi-pillar web pages for MySalesplat (React 19, TanStack Router, Tailwind v4) and engineered custom WordPress/PHP plugins for The Growth Hub — including a unified Tutor LMS student/mentor portal, flexible multi-tranche payment unlocking, and WooCommerce QR-code event ticketing.",
   },
   {
     title: "WordPress Developer (Contract) - Regia Digital Agency",

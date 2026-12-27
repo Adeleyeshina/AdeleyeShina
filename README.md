@@ -28,7 +28,7 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 
 - 🏢 **PropTech SaaS (`OurProperty.ng`):** Building and maintaining a multi-role real estate SaaS ecosystem (web app, admin portal, and public marketing site) in **Next.js, TypeScript, TanStack Query & Zustand** — covering property management, accounting, HRM, referrals, wallets, and guarantor approvals.
 - 🏦 **Fintech & Core Banking (`N.E.A.T` & `MicroPay Corporate`):** Engineered production **Go** microservices, **Wema ALAT** wallet & facial biometric integrations, **BVN/NIN** verification, loan/approval workflows, audit trails, and **React/Mantine** operations dashboards.
-- 🛒 **POS, E-Commerce & SaaS Platforms:** Built modular Point-of-Sale software (**MD Genuine POS**), **Salesplat** multi-pillar web app, **Mico Supply**, **NadiiTech Engineering**, **Iali**, and **Tbanj Apartments** with **Paystack/Stripe** payments, **Redis** caching, and bulk CSV/Excel pipelines.
+- 🛒 **POS, E-Commerce & SaaS Platforms:** Built modular Point-of-Sale software (**MD Genuine POS**), **MySalesplat** multi-pillar web app, **Mico Supply**, **NadiiTech Engineering**, **Iali**, and **Tbanj Apartments** with **Paystack/Stripe** payments, **Redis** caching, and bulk CSV/Excel pipelines.
 - 🔌 **WordPress & Custom Plugin Engineering:** Specialist in building production WordPress websites with **Elementor, TagDiv Composer & page builders** (`CentralPulse News`, `EarnBnB`, `CastleLuxury Shortlet`, `TrueHealthPro`, `Health Nest`) **and** engineering custom **PHP plugins & features from scratch** — including **Tutor LMS** portals, tranche installment payments, and **WooCommerce QR-code** event ticketing & check-in systems.
 
 ---
@@ -58,14 +58,14 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 <summary><b>🛒 POS, Hiring & E-Commerce Platforms</b></summary>
 
 - **MD Genuine POS:** Built a modular POS & inventory dashboard (`React 19`, `TypeScript`, `TanStack Query`, `Zustand`, `Recharts`) with CSV/Excel bulk product imports, drag-and-drop image uploads, and PDF report generation.
-- **Salesplat & Iali:** Built core multi-pillar pages (Training, Advisory, Analytical, Technologies, Businesses, Individuals, Events & Press) for **Salesplat** (`React 19`, `TanStack Router`, `Tailwind v4`, `Framer Motion`) and **Iali** — a two-way hiring platform with JWT auth & automated PDF CV parsing.
+- **MySalesplat & Iali:** Built core multi-pillar pages (Training, Advisory, Analytical, Technologies, Businesses, Individuals, Events & Press) for **MySalesplat** (`React 19`, `TanStack Router`, `Tailwind v4`, `Framer Motion`) and **Iali** — a two-way hiring platform with JWT auth & automated PDF CV parsing.
 
 </details>
 
 <details open>
 <summary><b>🔌 WordPress Architecture, Elementor Builds & Custom Plugin Development</b></summary>
 
-- **Custom Plugin & Feature Engineering (The Growth Hub / Salesplat — PHP / WordPress / WooCommerce):** Built bespoke WordPress functionality from scratch — including the **Growth Hub Portal** unified Tutor LMS dashboard (`v1.1.4` for students, offline learners, mentors & admins), a **Tranche Installment Payment** plugin (flexible 2–4 stage course unlocking), and an **Event Management & QR-Code Door Check-In** plugin for **WooCommerce**.
+- **Custom Plugin & Feature Engineering (The Growth Hub / MySalesplat — PHP / WordPress / WooCommerce):** Built bespoke WordPress functionality from scratch — including the **Growth Hub Portal** unified Tutor LMS dashboard (`v1.1.4` for students, offline learners, mentors & admins), a **Tranche Installment Payment** plugin (flexible 2–4 stage course unlocking), and an **Event Management & QR-Code Door Check-In** plugin for **WooCommerce**.
 - **Page Builder & High-Converting Business Sites:** Deliver responsive, SEO-optimized websites with **Elementor** and **TagDiv Composer** across media/news (**CentralPulse News**), real estate/shortlets (**EarnBnB**, **CastleLuxury Shortlet**), and healthcare/telemedicine (**TrueHealthPro**, **Health Nest**).
 
 </details>
@@ -79,7 +79,7 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 | **OurProperty.ng Suite** | PropTech SaaS | Multi-role real estate SaaS for rent management, property sales, accounting/PDF reporting & operations portals. | `Next.js` `TypeScript` `React Query` `Zustand` `Tailwind` | [Live Site](https://ourproperty.ng/) |
 | **N.E.A.T & MicroPay Core Banking** | Fintech / ERP | Core banking APIs, mobile wallet/KYC (`Wema ALAT`, `BVN/NIN`), loan lifecycle, audit trails & ops UI. | `Go` `Gin` `Buffalo` `PostgreSQL` `React` `Mantine` | *Production / Private* |
 | **MD Genuine POS** | Retail / POS | Point-of-sale & inventory system with `Recharts` analytics, CSV/Excel bulk import & `jsPDF` exports. | `React` `TypeScript` `Vite` `TanStack Query` `Zustand` | [Repo](https://github.com/Adeleyeshina/MD-Genuine-POS) |
-| **Salesplat** | B2B Growth OS | Sales & growth operating system for African businesses — training, advisory, analytics, talent & tech ecosystem + CMS/admin panel. | `React` `TypeScript` `TanStack Router` `TanStack Query` `Tailwind v4` | *Client / Private* |
+| **MySalesplat** | B2B Growth OS | Sales & growth operating system for African businesses — training, advisory, analytics, talent & tech ecosystem + CMS/admin panel. | `React` `TypeScript` `TanStack Router` `TanStack Query` `Tailwind v4` | *Client / Private* |
 | **Mico Supply** | E-Commerce | Construction materials storefront, contractor delivery support & admin inventory/order dashboard. | `Next.js` `TypeScript` `MongoDB` `Paystack` `Zustand` | [Live Site](https://micosupply.com/) |
 | **NadiiTech Engineering** | E-Commerce | Engineering services booking & e-commerce platform with cart, checkout & `Redis` caching. | `React` `Node.js` `Express` `MongoDB` `Redis` `Paystack` | [Live Site](https://nadiitechengineering.com/) |
 | **Aktiiv Mind Fashion** | E-Commerce | Full-stack fashion e-commerce store with cart, checkout, `Cloudinary` media & `Paystack` payments. | `React` `Node.js` `Express` `MongoDB` `Paystack` `Zustand` | [Live Site](https://amfh.shop/) |

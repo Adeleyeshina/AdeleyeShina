@@ -64,8 +64,8 @@ const Hero = () => {
           View Projects
         </Link>
         <a
-        href={CV}
-        download
+          href={CV}
+          download="Shina Resume.pdf"
           className="px-6 py-3 rounded-lg bg-surface text-brand font-semibold shadow-md hover:scale-105 transition-transform"
         >
           Download CV
