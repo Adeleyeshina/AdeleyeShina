@@ -38,9 +38,9 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 <details open>
 <summary><b>🏢 Real Estate SaaS Ecosystem — OurProperty.ng (Web App, Admin & Landing)</b></summary>
 
-- Contributed across three production Next.js codebases powering **OurProperty.ng**: the core multi-role SaaS platform (`accounting`, `hrm`, `inventories`, `listing`, `management`, `reservation`, `wallet`, `documents`, `reports`, `community`), the internal admin console, and the public marketing site.
-- Built role-aware property & referral workflows (dynamic branch, account manager, and staff assignment logic, referral sales transaction mapping, and post-create role routing).
-- Implemented internal admin controls including **guarantor approval workflows**, **mobile app force-update management**, permission-gated search overlays, and **Pusher / Laravel Echo** real-time updates.
+- Contributed across the **OurProperty.ng** production Next.js ecosystem — spanning the multi-role PropTech SaaS platform, internal operations portal, and redesigned public website.
+- Built end-to-end **Rent Management**, **Property Sales & Installment Workflows**, **Accounting & Financial Reporting** (invoicing, receipts, disbursements, and PDF statements), and **Multi-Role Landlord, Tenant & Staff Portals**.
+- Delivered role-based access control (RBAC), approval workflows, **Pusher / Laravel Echo** real-time messaging/notifications, and performance-focused UI components.
 
 </details>
 
@@ -50,6 +50,7 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 - Developed RESTful internal & external core banking services in **Go (Gin, Buffalo, GORM)** backed by **PostgreSQL** and documented via **Swagger/OpenAPI**.
 - Integrated **Wema ALAT** wallet creation & facial biometric authentication, **BVN/NIN** identity & facial verification, virtual account management, and HMAC-signed webhook callbacks.
 - Built operational banking & ERP modules including loan closure & NPL tenant setup, chronological approval inboxes, audit trails, server-side **Excel/PDF** financial reports, and **React + Mantine** operations UIs.
+- Wrote **unit & HTTP integration tests** (`Go testing`, `net/http/httptest`, `Testify`, `go-sqlmock`, and in-memory SQLite DB tests) covering core banking routes, tenant/loan closure logic, audit trails, Excel exports, and biometric KYC integrations.
 
 </details>
 
@@ -64,7 +65,7 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 <details open>
 <summary><b>🔌 WordPress Architecture, Elementor Builds & Custom Plugin Development</b></summary>
 
-- **Custom Plugin & Feature Engineering (PHP / WordPress Hooks / WooCommerce):** Build bespoke WordPress functionality from scratch — including the **Growth Hub Portal** LMS dashboard, a **Tranche Installment Payment** plugin for **Tutor LMS**, and an **Event Management & QR-Code Door Check-In** plugin for **WooCommerce**.
+- **Custom Plugin & Feature Engineering (The Growth Hub / Salesplat — PHP / WordPress / WooCommerce):** Built bespoke WordPress functionality from scratch — including the **Growth Hub Portal** unified Tutor LMS dashboard (`v1.1.4` for students, offline learners, mentors & admins), a **Tranche Installment Payment** plugin (flexible 2–4 stage course unlocking), and an **Event Management & QR-Code Door Check-In** plugin for **WooCommerce**.
 - **Page Builder & High-Converting Business Sites:** Deliver responsive, SEO-optimized websites with **Elementor** and **TagDiv Composer** across media/news (**CentralPulse News**), real estate/shortlets (**EarnBnB**, **CastleLuxury Shortlet**), and healthcare/telemedicine (**TrueHealthPro**, **Health Nest**).
 
 </details>
@@ -75,15 +76,15 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 
 | Project | Domain | What It Does | Stack | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **OurProperty.ng Suite** | PropTech SaaS | Multi-role real estate SaaS (`accounting`, `hrm`, `listings`, `wallet`, `referrals`), admin portal & marketing site. | `Next.js` `TypeScript` `React Query` `Zustand` `Tailwind` | [Live Site](https://ourproperty.ng/) |
+| **OurProperty.ng Suite** | PropTech SaaS | Multi-role real estate SaaS for rent management, property sales, accounting/PDF reporting & operations portals. | `Next.js` `TypeScript` `React Query` `Zustand` `Tailwind` | [Live Site](https://ourproperty.ng/) |
 | **N.E.A.T & MicroPay Core Banking** | Fintech / ERP | Core banking APIs, mobile wallet/KYC (`Wema ALAT`, `BVN/NIN`), loan lifecycle, audit trails & ops UI. | `Go` `Gin` `Buffalo` `PostgreSQL` `React` `Mantine` | *Production / Private* |
-| **MD Genuine POS** | Retail / POS | Point-of-sale & inventory system with `Recharts` analytics, CSV/Excel bulk import & `jsPDF` exports. | `React 19` `TypeScript` `Vite` `TanStack Query` `Zustand` | [Repo](https://github.com/Adeleyeshina/MD-Genuine-POS) |
-| **Salesplat** | B2B Growth OS | Sales & growth operating system for African businesses — training, advisory, analytics, talent & tech ecosystem + CMS/admin panel. | `React 19` `TypeScript` `TanStack Router` `TanStack Query` `Tailwind v4` | *Client / Private* |
+| **MD Genuine POS** | Retail / POS | Point-of-sale & inventory system with `Recharts` analytics, CSV/Excel bulk import & `jsPDF` exports. | `React` `TypeScript` `Vite` `TanStack Query` `Zustand` | [Repo](https://github.com/Adeleyeshina/MD-Genuine-POS) |
+| **Salesplat** | B2B Growth OS | Sales & growth operating system for African businesses — training, advisory, analytics, talent & tech ecosystem + CMS/admin panel. | `React` `TypeScript` `TanStack Router` `TanStack Query` `Tailwind v4` | *Client / Private* |
 | **Mico Supply** | E-Commerce | Construction materials storefront, contractor delivery support & admin inventory/order dashboard. | `Next.js` `TypeScript` `MongoDB` `Paystack` `Zustand` | [Live Site](https://micosupply.com/) |
 | **NadiiTech Engineering** | E-Commerce | Engineering services booking & e-commerce platform with cart, checkout & `Redis` caching. | `React` `Node.js` `Express` `MongoDB` `Redis` `Paystack` | [Live Site](https://nadiitechengineering.com/) |
 | **Aktiiv Mind Fashion** | E-Commerce | Full-stack fashion e-commerce store with cart, checkout, `Cloudinary` media & `Paystack` payments. | `React` `Node.js` `Express` `MongoDB` `Paystack` `Zustand` | [Live Site](https://amfh.shop/) |
 | **Iali** | HR Tech | Two-way hiring platform for Nigeria with JWT auth, role flows & automated PDF CV parsing. | `React` `Express` `Prisma` `JWT` `Zod` `Multer` | [Repo](https://github.com/Adeleyeshina/iali) |
-| **Tbanj MarketPlace & Apartments** | Real Estate | Property marketplace & shortlet platform with `Leaflet` maps, `Paystack`, `Cloudinary` & admin CMS. | `Next.js` `React` `TypeScript` `MongoDB` `Paystack` | [Market](https://tbanj-ap.vercel.app/) · [Shortlet](https://tbanjapartment.com/) · [Repo](https://github.com/Adeleyeshina/tbanj) |
+| **Geopex Consult & Tbanj Apartments** | Real Estate | Surveying, architecture & property marketplace (`Geopex`) + shortlet platform (`Tbanj`) with `Leaflet` maps, `Cloudinary` & admin CMS. | `Next.js` `React` `TypeScript` `MongoDB` `Leaflet` | [Geopex](https://geopexconsult.com/) · [Tbanj](https://tbanjapartment.com/) · [Repo](https://github.com/Adeleyeshina/tbanj) |
 | **Growth Hub WP Plugin Suite** | WordPress Plugins | Custom PHP plugins: LMS portal, Tutor LMS tranche installment payments & WooCommerce QR-code event ticketing. | `PHP` `WordPress` `WooCommerce` `Elementor` | [Events](https://github.com/Adeleyeshina/event-listing-plugin) · [Tranche](https://github.com/Adeleyeshina/tranche-payment-wordpress-plugin-for-tutor-lms) · [LMS](https://github.com/Adeleyeshina/growth-hub-portal-lms-dashboard) |
 | **CentralPulse / EarnBnB / CastleLuxury / TrueHealthPro** | WordPress Builds | Responsive **Elementor** & **TagDiv Composer** sites for news media, shortlet marketplaces & telemedicine. | `WordPress` `PHP` `Elementor` `TagDiv` `SEO` | [CentralPulse](https://centralpulse.ng/) · [EarnBnB](https://earnbnb.ng/) · [Castle](https://castleluxuryshortlet.ng/) · [TrueHealth](https://truehealthpro.wasmer.app/) |
 | **SHILTECH & Lightwaves** | Industrial / Web | Responsive engineering & construction service websites with quote/contact mail pipelines. | `HTML5` `CSS3` `JavaScript` `Node.js` `Nodemailer` | [Shiltech](https://www.shiltech.org/) · [Lightwaves](https://lightwavesconstruction.netlify.app/) |
@@ -104,7 +105,8 @@ From multi-role **Next.js + TypeScript SaaS platforms (`OurProperty.ng`)** and *
 | :--- | :--- |
 | **Languages** | Go, TypeScript, JavaScript (ES7+), PHP, SQL, HTML5, CSS3 |
 | **Backend & APIs** | Gin, GoBuffalo, Node.js, Express.js, GORM, Prisma, Mongoose, REST APIs, Swagger/OpenAPI, JWT/OAuth, HMAC Webhooks |
-| **Frontend & Mobile** | React 19, Next.js, React Native, Expo, Vue.js, Tailwind CSS, Mantine, Shadcn UI, Material UI, Framer Motion, GSAP |
+| **Testing & QA** | Unit & Component Testing (`React Testing Library`, `Jest`, `Vitest`, `Go testing`, `net/http/httptest`, `Testify`, `go-sqlmock`) |
+| **Frontend & Mobile** | React, Next.js, React Native, Expo, Vue.js, Tailwind CSS, Mantine, Shadcn UI, Material UI, Framer Motion, GSAP |
 | **State, Routing & Data** | TanStack Query, TanStack Router, Zustand, React Hook Form, Zod, Recharts, ECharts, ApexCharts, SheetJS (`xlsx`), jsPDF |
 | **Databases & Caching** | PostgreSQL, MongoDB, MySQL, SQLite, Redis |
 | **Payments, CMS & Cloud** | Paystack, Stripe, WordPress (Custom Plugins & Elementor), WooCommerce, Shopify, Cloudinary, Vercel, Netlify, Git & GitHub |

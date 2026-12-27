@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger);
 const highlights = [
   {
     icon: <FaProjectDiagram className="text-brand text-4xl" />,
-    number: "20+",
+    number: "25+",
     label: "Projects Completed",
   },
   {

@@ -1,5 +1,5 @@
-import { FaCode, FaMobileAlt, FaShoppingCart } from "react-icons/fa";
-import { SiWordpress, SiShopify, SiWix } from "react-icons/si"; // add SiWix
+import { FaCode, FaMobileAlt, FaServer, FaShoppingCart } from "react-icons/fa";
+import { SiWordpress, SiShopify } from "react-icons/si";
 import type { ReactNode } from "react";
 
 export interface Service {
@@ -12,38 +12,38 @@ export interface Service {
 export const services: Service[] = [
   {
     key: "web-dev",
-    title: "Web Development",
-    desc: "Building modern, responsive websites with React, TypeScript, and TailwindCSS.",
+    title: "Fullstack, SaaS & Technical SEO",
+    desc: "Building scalable SaaS web apps with Next.js, React, TypeScript, TanStack Query, dynamic XML sitemaps, JSON-LD schema, and OpenGraph SEO.",
     icon: <FaCode className="text-brand text-5xl" />,
+  },
+  {
+    key: "backend-dev",
+    title: "Backend & Fintech APIs",
+    desc: "Architecting RESTful services, KYC/wallet integrations, and reporting pipelines in Go, Node.js, PostgreSQL, MongoDB, and Redis.",
+    icon: <FaServer className="text-brand text-5xl" />,
+  },
+  {
+    key: "wordpress",
+    title: "WordPress & Custom Plugins",
+    desc: "Building sites with Elementor & TagDiv Composer plus custom PHP plugins: unified LMS portals, tranche installment payments, and WooCommerce QR-code ticketing.",
+    icon: <SiWordpress className="text-blue-600 text-5xl" />,
+  },
+  {
+    key: "ecommerce",
+    title: "E-Commerce & POS Systems",
+    desc: "Custom storefronts, inventory/POS dashboards, and secure payment flows with Paystack, Stripe, and Shopify.",
+    icon: <FaShoppingCart className="text-brand text-5xl" />,
   },
   {
     key: "mobile-dev",
     title: "Mobile Development",
-    desc: "Cross-platform mobile apps with React Native and Expo.",
+    desc: "Cross-platform mobile apps built with React Native and Expo with smooth native integrations.",
     icon: <FaMobileAlt className="text-brand text-5xl" />,
   },
   {
-    key: "ecommerce",
-    title: "E-commerce Solutions",
-    desc: "Custom online stores with Shopify or full-stack solutions with secure payments like Paystack.",
-    icon: <FaShoppingCart className="text-brand text-5xl" />,
-  },
-  {
-    key: "wordpress",
-    title: "WordPress Development",
-    desc: "Professional WordPress websites tailored for businesses and blogs.",
-    icon: <SiWordpress className="text-blue-600 text-5xl" />,
-  },
-  {
     key: "shopify",
-    title: "Shopify Stores",
-    desc: "High-converting Shopify stores with custom themes and seamless product management.",
+    title: "Shopify & CMS Solutions",
+    desc: "High-converting Shopify stores and Wix sites with custom themes, third-party apps, and SEO optimization.",
     icon: <SiShopify className="text-green-600 text-5xl" />,
-  },
-  {
-    key: "wix",
-    title: "Wix Development",
-    desc: "Custom Wix websites for businesses and personal projects with easy management.",
-    icon: <SiWix className="text-purple-600 text-5xl" />, // Wix icon
   },
 ];

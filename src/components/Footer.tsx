@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { FaGithub, FaLinkedin,  FaWhatsapp, } from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaWhatsapp } from "react-icons/fa";
 
 const Footer = () => {
    const phoneNumber = "+2349056159803"; 
@@ -21,8 +21,8 @@ const Footer = () => {
           <Link to="/projects" className="hover:text-brand transition-colors">
             Projects
           </Link>
-          <Link to="/services" className="hover:text-brand transition-colors">
-            Services
+          <Link to="/skills" className="hover:text-brand transition-colors">
+            Skills
           </Link>
           <Link to="/contact" className="hover:text-brand transition-colors">
             Contact
@@ -40,12 +40,11 @@ const Footer = () => {
             <FaGithub />
           </Link>
           <Link
-            to="https://linkedin.com/in/yourusername"
-            target="_blank"
-            rel="noopener noreferrer"
+            to="mailto:adeleyeshina4@gmail.com"
+            aria-label="Email"
             className="text-primarytext hover:text-brand transition-colors"
           >
-            <FaLinkedin />
+            <FaEnvelope />
           </Link>
           <Link
             to={`https://wa.me/${phoneNumber}?text=${message}`}

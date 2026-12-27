@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import profile from "../../assets/images/profile.png"
@@ -59,16 +60,17 @@ const AboutPreview = () => {
                     </h2>
                     <p className="text-secondarytext mb-8 leading-relaxed max-w-xl">
                         I’m <span className="text-primarytext font-semibold">Shina Adeleye</span>,
-                        a passionate developer skilled in building modern web and mobile
-                        applications using React, React Native, Expo, Node JS and TailwindCSS.
-                        I love crafting clean, functional, and engaging digital experiences.
+                        a Fullstack Software Engineer with 3+ years of experience building PropTech SaaS
+                        platforms, Fintech &amp; Core Banking APIs in <span className="font-medium">Go &amp; Node.js</span>,
+                        retail POS &amp; hiring systems, modern React/Next.js web &amp; mobile apps, and
+                        custom WordPress plugins.
                     </p>
-                    <a
-                        href="/about"
+                    <Link
+                        to="/about"
                         className="inline-block px-6 py-3 rounded-lg bg-brand text-white font-semibold shadow-md hover:scale-105 transition-transform"
                     >
                         Learn More
-                    </a>
+                    </Link>
                 </div>
 
                 <div className="fade-item flex justify-center">

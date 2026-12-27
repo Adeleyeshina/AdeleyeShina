@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { FaEnvelope, FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaWhatsapp } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import emailjs from '@emailjs/browser';
 import toast from "react-hot-toast";
@@ -106,7 +106,7 @@ const handleFormSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         </h2>
         <p className="contact-item text-secondarytext mb-12 max-w-2xl mx-auto">
           I’d love to hear about your project! Fill out the form below or reach
-          out directly via email or LinkedIn.
+          out directly via email, WhatsApp, or GitHub.
         </p>
 
         {/* Contact Form */}
@@ -160,17 +160,10 @@ const handleFormSubmit = (e: React.FormEvent<HTMLFormElement>) => {
             to="https://github.com/Adeleyeshina/"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="GitHub"
             className="text-primarytext hover:text-brand transition-colors"
           >
             <FaGithub />
-          </Link>
-          <Link
-            to="https://linkedin.com/in/yourusername"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-primarytext hover:text-brand transition-colors"
-          >
-            <FaLinkedin />
           </Link>
           <Link
              to={`https://wa.me/${phoneNumber}?text=${message}`}

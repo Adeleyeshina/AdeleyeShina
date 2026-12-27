@@ -31,16 +31,18 @@ const AboutIntro = () => {
           About Me
         </h1>
         <p className="about-item text-lg text-secondarytext leading-relaxed mb-6">
-          Hi 👋 I’m <span className="text-primarytext font-semibold">Shina Adeleye</span>, 
-          a passionate <span className="text-brand">Web & Mobile Developer</span>.  
-          I specialize in <span className="font-semibold">React, React Native, Expo, 
-          Shopify, and WordPress</span>, creating modern, responsive, and user-focused 
-          digital solutions.
+          Hi 👋 I’m <span className="text-primarytext font-semibold">Shina Adeleye</span>,
+          a <span className="text-brand">Fullstack Software Engineer</span> with 3+ years of experience.
+          I specialize in <span className="font-semibold">Next.js, React, TypeScript, Go, Node.js,
+          PostgreSQL, MongoDB, and WordPress Plugin Engineering</span>, building scalable, user-focused
+          digital products.
         </p>
         <p className="about-item text-lg text-secondarytext leading-relaxed">
-          With experience in both academic projects and real-world freelancing, 
-          I’ve built e-commerce stores, telemedicine platforms, and mobile apps 
-          that help businesses grow and connect with people worldwide.
+          From multi-role PropTech SaaS platforms (with dynamic XML sitemaps, JSON-LD &amp;
+          OpenGraph SEO) and Go-powered core banking &amp; mobile wallet systems to retail
+          POS dashboards, two-way hiring platforms, B2B growth systems, and custom
+          WordPress/LMS plugins (unified member portals, tranche payments, and QR-code event
+          ticketing), I deliver production software end to end.
         </p>
       </div>
     </section>

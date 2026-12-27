@@ -1,21 +1,21 @@
 import { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { FaReact, FaNodeJs } from "react-icons/fa";
-import { SiExpo, SiTailwindcss, SiShopify, SiWordpress, SiTypescript } from "react-icons/si";
+import { SiTailwindcss, SiWordpress, SiTypescript, SiNextdotjs, SiGo, SiPostgresql } from "react-icons/si";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const skills = [
   { name: "React", icon: <FaReact className="text-sky-400 text-5xl" /> },
-  { name: "React Native", icon: <FaReact className="text-blue-500 text-5xl" /> },
-  { name: "Expo", icon: <SiExpo className="text-primary  text-5xl" /> },
-  { name: "TailwindCSS", icon: <SiTailwindcss className="text-cyan-400 text-5xl" /> },
+  { name: "Next.js", icon: <SiNextdotjs className="text-primarytext text-5xl" /> },
+  { name: "TypeScript", icon: <SiTypescript className="text-blue-600 text-5xl" /> },
+  { name: "Go (Golang)", icon: <SiGo className="text-cyan-500 text-5xl" /> },
   { name: "Node.js", icon: <FaNodeJs className="text-green-500 text-5xl" /> },
-  { name: "Shopify", icon: <SiShopify className="text-green-600 text-5xl" /> },
+  { name: "PostgreSQL", icon: <SiPostgresql className="text-sky-600 text-5xl" /> },
+  { name: "TailwindCSS", icon: <SiTailwindcss className="text-cyan-400 text-5xl" /> },
   { name: "WordPress", icon: <SiWordpress className="text-blue-700 text-5xl" /> },
-  { key: "typescript", name: "TypeScript", icon: <SiTypescript className="text-blue-600 text-5xl" /> },
-
 ];
 
 const SkillsPreview = () => {
@@ -42,7 +42,6 @@ const SkillsPreview = () => {
     }
   }, []);
 
-
   return (
     <section ref={sectionRef} className="w-full bg-background py-20 px-6">
       <div className="max-w-7xl mx-auto text-center">
@@ -52,10 +51,7 @@ const SkillsPreview = () => {
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-10 place-items-center">
           {skills.map((skill, index) => (
-            <div
-              key={index}
-              className="skill-item flex flex-col items-center"
-            >
+            <div key={index} className="skill-item flex flex-col items-center">
               {skill.icon}
               <p className="mt-3 text-primarytext font-medium">{skill.name}</p>
             </div>
@@ -63,16 +59,16 @@ const SkillsPreview = () => {
         </div>
 
         <div className="mt-10">
-          <a
-            href="/skills"
+          <Link
+            to="/skills"
             className="inline-block px-6 py-3 rounded-lg bg-brand text-white font-semibold shadow-md hover:scale-105 transition-transform"
           >
             See All Skills
-          </a>
+          </Link>
         </div>
       </div>
     </section>
-       );
+  );
 };
 
 export default SkillsPreview;

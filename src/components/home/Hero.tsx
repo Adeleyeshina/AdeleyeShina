@@ -2,15 +2,16 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import CV from '../../Shina Resume.pdf'
 
+const WORDS = ["Fullstack Engineer", "Backend Developer (Go & Node)", "Frontend Developer (Next.js)", "WordPress Plugin Developer"];
+
 const Hero = () => {
-  const words = ["Software Developer", "Fullstack Developer", "Mobile Developer", "Wordpress Developer"];
   const [text, setText] = useState("");
   const [wordIndex, setWordIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {
-    const currentWord = words[wordIndex];
-    let typingSpeed = isDeleting ? 50 : 120;
+    const currentWord = WORDS[wordIndex];
+    const typingSpeed = isDeleting ? 50 : 120;
 
     const handleTyping = () => {
       setText((prev) =>
@@ -23,7 +24,7 @@ const Hero = () => {
         setTimeout(() => setIsDeleting(true), 1000); // pause before deleting
       } else if (isDeleting && text === "") {
         setIsDeleting(false);
-        setWordIndex((prev) => (prev + 1) % words.length);
+        setWordIndex((prev) => (prev + 1) % WORDS.length);
       }
     };
 
